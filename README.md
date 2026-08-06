@@ -1,7 +1,10 @@
-Data Cleaning and Transformation:
+**Data Cleaning and Transformation:**
 The goal was to take a raw dataset with inconsistencies, missing values, and formatting errors and transform into downstream data analysis and business intelligence.
-Handling Missing dat
-Data Summrization
+
+---------------------
+
+**Handling Missing datas**
+Data Summarization
 Data Transformation(splitting & Merging)
 Data Formatting
 Conditional Formatting
@@ -9,6 +12,8 @@ Tools Used Microsoft EXCEL
 Text Function: LEFT,RIGHT,MID,PROPER,CONCANATE
 Data Tools:Remove Duplicates,Text-to-Columns, and Conditional Formatting.
 Data cleaning and transformation in Excel involves removing errors, duplicates, inconsistencies, and formatting issues so your dataset is accurate, reliable, and ready for analysis. The most powerful tools for this are built-in Excel functions (like TRIM, CLEAN, Remove Duplicates) and Power Query for automation.
+
+------------------------
 
 🔑 Key Data Cleaning Techniques in Excel
 Remove Duplicates
@@ -23,7 +28,9 @@ Standardize dates, times, and currency using Format Cells.
 
 Convert numbers stored as text into actual numbers.
 
-Clean Text Data
+-------------------
+
+**Clean Text Data**
 
 TRIM: Removes extra spaces.
 
@@ -31,7 +38,9 @@ CLEAN: Removes non-printable characters.
 
 PROPER/UPPER/LOWER: Standardizes capitalization.
 
-Handle Missing Values
+-------------------------
+
+**Handle Missing Values**
 Use Go To Special → Blanks to quickly locate them.
 
 Highlight Errors
@@ -45,7 +54,9 @@ Correct typos with Review → Spelling.
 
 Use Find & Replace for bulk corrections.
 
-⚙️ Data Transformation Techniques
+--------------------------
+
+**⚙️ Data Transformation Techniques**
 Text to Columns
 
 Split combined data (e.g., “Name, Address”) into separate columns.
