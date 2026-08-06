@@ -1,7 +1,7 @@
 **Data Cleaning and Transformation:**
 The goal was to take a raw dataset with inconsistencies, missing values, and formatting errors and transform into downstream data analysis and business intelligence.
 
----------------------
+-----------------
 
 **Handling Missing datas**
 Data Summarization
